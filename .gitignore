@@ -22,3 +22,4 @@ rime_deployer
 rime_patch
 
 /appimage/**
+*.gram
